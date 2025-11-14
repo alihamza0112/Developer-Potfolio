@@ -1,0 +1,118 @@
+FRONTEND DEVELOPER - RESUME
+
+================================================================================
+CONTACT INFORMATION
+================================================================================
+Email: developer@example.com
+GitHub: github.com/developer
+LinkedIn: linkedin.com/in/developer
+Portfolio: portfolio.example.com
+
+================================================================================
+PROFESSIONAL SUMMARY
+================================================================================
+Passionate Frontend Developer with 2 years of professional experience in 
+creating beautiful, responsive websites using modern technologies. Specialized 
+in React, Next.js, and TypeScript with a strong foundation in web design and 
+user experience. Expert in WordPress development and have foundational 
+knowledge in backend development with Supabase.
+
+================================================================================
+TECHNICAL SKILLS
+================================================================================
+
+Frontend Development:
+- React (Expert)
+- Next.js (Advanced)
+- TypeScript (Advanced)
+- JavaScript (Expert)
+- HTML5 (Expert)
+- CSS3 (Expert)
+- Tailwind CSS (Expert)
+- Material UI (Advanced)
+
+Backend & Tools:
+- Supabase (Intermediate)
+- Git & GitHub (Advanced)
+- WordPress (Expert)
+- Responsive Web Design
+- Web Performance Optimization
+- Cross-browser Compatibility
+
+================================================================================
+EDUCATION
+================================================================================
+
+Intermediate in Computer Science (ICS)
+Graduated: 2021
+- Strong foundation in programming fundamentals
+- Computer science core concepts
+- Database management basics
+
+Frontend Development Bootcamp
+Completed: 2022
+- Comprehensive online training in modern web development
+- React, TypeScript, and modern JavaScript
+- Responsive design and UI/UX principles
+- Version control with Git & GitHub
+
+================================================================================
+PROFESSIONAL EXPERIENCE
+================================================================================
+
+Frontend Developer (Freelance)
+2023 - Present
+
+- Developed 15+ responsive websites for various clients using React and Next.js
+- Built custom e-commerce platforms with integrated payment processing
+- Created analytics dashboards with real-time data visualization
+- Designed and implemented landing pages with high conversion rates
+- Developed WordPress themes and plugins for client websites
+- Collaborated with designers to translate mockups into pixel-perfect code
+- Optimized website performance achieving 95+ Lighthouse scores
+- Implemented SEO best practices for improved search rankings
+
+Key Projects:
+- E-Commerce Platform: Built full-featured shopping site with cart, checkout,
+  and payment integration using React, TypeScript, and Tailwind CSS
+- Analytics Dashboard: Created real-time data visualization dashboard with
+  interactive charts using Next.js and Material UI
+- Business Landing Pages: Developed high-converting landing pages with smooth
+  animations and optimized performance
+- Blog Platform: Built content management system with markdown support and
+  SEO optimization
+
+================================================================================
+ACHIEVEMENTS
+================================================================================
+
+- Successfully delivered 15+ client projects on time and within budget
+- Maintained 100% client satisfaction rate with positive testimonials
+- Improved website load times by 40% through optimization techniques
+- Built responsive designs that work flawlessly across all devices
+- Contributed to open-source projects on GitHub
+
+================================================================================
+LANGUAGES
+================================================================================
+
+- English (Fluent)
+- Urdu (Native)
+
+================================================================================
+INTERESTS
+================================================================================
+
+- Learning new web technologies and frameworks
+- Contributing to open-source projects
+- Writing technical blog posts and tutorials
+- UI/UX design and modern web trends
+- Web performance optimization
+
+================================================================================
+REFERENCES
+================================================================================
+
+Available upon request
+
+Last Updated: November 2025
